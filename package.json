@@ -1,0 +1,19 @@
+{
+  "name": "kuddev-profile",
+  "private": true,
+  "description": "Minimalist kinetic SVG GitHub profile README for @Kuddev",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "glyphs": "node scripts/glyphs.mjs",
+    "fetch": "node scripts/fetch.mjs",
+    "render": "node scripts/render.mjs",
+    "pin": "node scripts/render.mjs --pin",
+    "build": "node scripts/glyphs.mjs && node scripts/fetch.mjs && node scripts/render.mjs"
+  },
+  "devDependencies": {
+    "opentype.js": "^1.3.4"
+  }
+}

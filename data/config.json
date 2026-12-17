@@ -1,0 +1,29 @@
+{
+  "user": "Kuddev",
+  "name": "KUDDEV",
+  "subtitle": "NATIVE SYSTEMS  ·  GPU TERMINALS  ·  AI WORKFLOWS",
+  "stack": "RUST · GPUI · TYPESCRIPT",
+  "flagship": {
+    "repo": "Kuddev/pebrel",
+    "title": "Pebrel",
+    "tag": "FLAGSHIP",
+    "desc": "GPU-accelerated native terminal, SSH workspace & AI CLI home.",
+    "siteLabel": "pebrel.com ↗",
+    "siteHref": "https://pebrel.com"
+  },
+  "ecosystem": [
+    {
+      "repo": "Kuddev/SMRmanager",
+      "title": "SMRmanager",
+      "tag": "DESKTOP APP",
+      "desc": "Manage Skills, MCP servers & Rules across AI coding clients.",
+      "zh": "一站式管理 AI 编程客户端的 Skills / MCP / Rules。"
+    }
+  ],
+  "links": [
+    { "slug": "pebrel", "label": "Pebrel ↗", "href": "https://github.com/Kuddev/pebrel" },
+    { "slug": "smrmanager", "label": "SMRmanager ↗", "href": "https://github.com/Kuddev/SMRmanager" },
+    { "slug": "website", "label": "pebrel.com ↗", "href": "https://pebrel.com" },
+    { "slug": "discord", "label": "Discord ↗", "href": "https://discord.gg/VFn4rcxmhn" }
+  ]
+}
