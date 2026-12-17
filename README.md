@@ -2,32 +2,32 @@
 
 <div align="center">
 <a href="https://pebrel.com"><picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="./assets/banner-n-dark.svg" />
-  <source media="(max-width: 640px)" srcset="./assets/banner-n-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
-  <img src="./assets/banner-light.svg" alt="Kuddev — NATIVE SYSTEMS  ·  GPU TERMINALS  ·  AI WORKFLOWS" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/c3a2c4f9ae738f1b0b91f828c74ec2ed981a4525/assets/banner-n-dark.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/c3a2c4f9ae738f1b0b91f828c74ec2ed981a4525/assets/banner-n-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/c3a2c4f9ae738f1b0b91f828c74ec2ed981a4525/assets/banner-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Kuddev/Kuddev/c3a2c4f9ae738f1b0b91f828c74ec2ed981a4525/assets/banner-light.svg" alt="Kuddev — NATIVE SYSTEMS  ·  GPU TERMINALS  ·  AI WORKFLOWS" />
 </picture></a>
 </div>
 
 <div align="center">
 <a href="https://github.com/Kuddev/pebrel"><picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="./assets/bento-n-dark.svg" />
-  <source media="(max-width: 640px)" srcset="./assets/bento-n-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/bento-dark.svg" />
-  <img src="./assets/bento-light.svg" alt="Kuddev — Pebrel, SMRmanager &amp; Annual Signal" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/c3a2c4f9ae738f1b0b91f828c74ec2ed981a4525/assets/bento-n-dark.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/c3a2c4f9ae738f1b0b91f828c74ec2ed981a4525/assets/bento-n-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/c3a2c4f9ae738f1b0b91f828c74ec2ed981a4525/assets/bento-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Kuddev/Kuddev/c3a2c4f9ae738f1b0b91f828c74ec2ed981a4525/assets/bento-light.svg" alt="Kuddev — Pebrel, SMRmanager &amp; Annual Signal" />
 </picture></a>
 </div>
 
 <p align="center"><a href="https://github.com/Kuddev/pebrel"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-pebrel-dark.svg" />
-  <img src="./assets/link-pebrel-light.svg" alt="Pebrel ↗" width="88" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/c3a2c4f9ae738f1b0b91f828c74ec2ed981a4525/assets/link-pebrel-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Kuddev/Kuddev/c3a2c4f9ae738f1b0b91f828c74ec2ed981a4525/assets/link-pebrel-light.svg" alt="Pebrel ↗" width="88" />
 </picture></a>&nbsp;&nbsp;<a href="https://github.com/Kuddev/SMRmanager"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-smrmanager-dark.svg" />
-  <img src="./assets/link-smrmanager-light.svg" alt="SMRmanager ↗" width="118" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/c3a2c4f9ae738f1b0b91f828c74ec2ed981a4525/assets/link-smrmanager-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Kuddev/Kuddev/c3a2c4f9ae738f1b0b91f828c74ec2ed981a4525/assets/link-smrmanager-light.svg" alt="SMRmanager ↗" width="118" />
 </picture></a>&nbsp;&nbsp;<a href="https://pebrel.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-website-dark.svg" />
-  <img src="./assets/link-website-light.svg" alt="pebrel.com ↗" width="118" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/c3a2c4f9ae738f1b0b91f828c74ec2ed981a4525/assets/link-website-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Kuddev/Kuddev/c3a2c4f9ae738f1b0b91f828c74ec2ed981a4525/assets/link-website-light.svg" alt="pebrel.com ↗" width="118" />
 </picture></a>&nbsp;&nbsp;<a href="https://discord.gg/VFn4rcxmhn"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-discord-dark.svg" />
-  <img src="./assets/link-discord-light.svg" alt="Discord ↗" width="96" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/c3a2c4f9ae738f1b0b91f828c74ec2ed981a4525/assets/link-discord-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Kuddev/Kuddev/c3a2c4f9ae738f1b0b91f828c74ec2ed981a4525/assets/link-discord-light.svg" alt="Discord ↗" width="96" />
 </picture></a></p>
