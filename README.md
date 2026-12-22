@@ -2,32 +2,32 @@
 
 <div align="center">
 <a href="https://pebrel.com"><picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/2a1b07dec9be08cead12cb64b0c9b2f0a261ab7b/assets/banner-n-dark.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/2a1b07dec9be08cead12cb64b0c9b2f0a261ab7b/assets/banner-n-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/2a1b07dec9be08cead12cb64b0c9b2f0a261ab7b/assets/banner-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Kuddev/Kuddev/2a1b07dec9be08cead12cb64b0c9b2f0a261ab7b/assets/banner-light.svg" alt="Kuddev — NATIVE SYSTEMS  ·  GPU TERMINALS  ·  AI WORKFLOWS" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/05a68fe294063e4d2057cd3d102bc57a4f907032/assets/banner-n-dark.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/05a68fe294063e4d2057cd3d102bc57a4f907032/assets/banner-n-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/05a68fe294063e4d2057cd3d102bc57a4f907032/assets/banner-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Kuddev/Kuddev/05a68fe294063e4d2057cd3d102bc57a4f907032/assets/banner-light.svg" alt="Kuddev — NATIVE SYSTEMS  ·  GPU TERMINALS  ·  AI WORKFLOWS" />
 </picture></a>
 </div>
 
 <div align="center">
 <a href="https://github.com/Kuddev/pebrel"><picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/2a1b07dec9be08cead12cb64b0c9b2f0a261ab7b/assets/bento-n-dark.svg" />
-  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/2a1b07dec9be08cead12cb64b0c9b2f0a261ab7b/assets/bento-n-light.svg" />
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/2a1b07dec9be08cead12cb64b0c9b2f0a261ab7b/assets/bento-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Kuddev/Kuddev/2a1b07dec9be08cead12cb64b0c9b2f0a261ab7b/assets/bento-light.svg" alt="Kuddev — Pebrel, SMRmanager &amp; Annual Signal" />
+  <source media="(prefers-color-scheme: dark) and (max-width: 640px)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/05a68fe294063e4d2057cd3d102bc57a4f907032/assets/bento-n-dark.svg" />
+  <source media="(max-width: 640px)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/05a68fe294063e4d2057cd3d102bc57a4f907032/assets/bento-n-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/05a68fe294063e4d2057cd3d102bc57a4f907032/assets/bento-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Kuddev/Kuddev/05a68fe294063e4d2057cd3d102bc57a4f907032/assets/bento-light.svg" alt="Kuddev — Pebrel, SMRmanager &amp; Annual Signal" />
 </picture></a>
 </div>
 
 <p align="center"><a href="https://github.com/Kuddev/pebrel"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/2a1b07dec9be08cead12cb64b0c9b2f0a261ab7b/assets/link-pebrel-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Kuddev/Kuddev/2a1b07dec9be08cead12cb64b0c9b2f0a261ab7b/assets/link-pebrel-light.svg" alt="Pebrel ↗" width="88" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/05a68fe294063e4d2057cd3d102bc57a4f907032/assets/link-pebrel-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Kuddev/Kuddev/05a68fe294063e4d2057cd3d102bc57a4f907032/assets/link-pebrel-light.svg" alt="Pebrel ↗" width="88" />
 </picture></a>&nbsp;&nbsp;<a href="https://github.com/Kuddev/SMRmanager"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/2a1b07dec9be08cead12cb64b0c9b2f0a261ab7b/assets/link-smrmanager-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Kuddev/Kuddev/2a1b07dec9be08cead12cb64b0c9b2f0a261ab7b/assets/link-smrmanager-light.svg" alt="SMRmanager ↗" width="118" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/05a68fe294063e4d2057cd3d102bc57a4f907032/assets/link-smrmanager-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Kuddev/Kuddev/05a68fe294063e4d2057cd3d102bc57a4f907032/assets/link-smrmanager-light.svg" alt="SMRmanager ↗" width="118" />
 </picture></a>&nbsp;&nbsp;<a href="https://pebrel.com"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/2a1b07dec9be08cead12cb64b0c9b2f0a261ab7b/assets/link-website-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Kuddev/Kuddev/2a1b07dec9be08cead12cb64b0c9b2f0a261ab7b/assets/link-website-light.svg" alt="pebrel.com ↗" width="118" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/05a68fe294063e4d2057cd3d102bc57a4f907032/assets/link-website-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Kuddev/Kuddev/05a68fe294063e4d2057cd3d102bc57a4f907032/assets/link-website-light.svg" alt="pebrel.com ↗" width="118" />
 </picture></a>&nbsp;&nbsp;<a href="https://discord.gg/VFn4rcxmhn"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/2a1b07dec9be08cead12cb64b0c9b2f0a261ab7b/assets/link-discord-dark.svg" />
-  <img src="https://raw.githubusercontent.com/Kuddev/Kuddev/2a1b07dec9be08cead12cb64b0c9b2f0a261ab7b/assets/link-discord-light.svg" alt="Discord ↗" width="96" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kuddev/Kuddev/05a68fe294063e4d2057cd3d102bc57a4f907032/assets/link-discord-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Kuddev/Kuddev/05a68fe294063e4d2057cd3d102bc57a4f907032/assets/link-discord-light.svg" alt="Discord ↗" width="96" />
 </picture></a></p>
