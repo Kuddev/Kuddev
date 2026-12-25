@@ -1,8 +1,8 @@
 {
- "fetchedAt": "2026-12-25T06:00:40.057Z",
+ "fetchedAt": "2026-12-25T13:48:53.806Z",
  "followers": 20,
  "repos": 7,
- "stars": 4465,
+ "stars": 4477,
  "contributions": 4759,
  "days": [
   ["2025-12-21", 0],
@@ -378,8 +378,8 @@
  ],
  "repoStats": {
   "Kuddev/pebrel": {
-   "stars": 4163,
-   "forks": 241,
+   "stars": 4168,
+   "forks": 242,
    "language": "Rust",
    "release": {
     "tag": "v2.7.0",
